@@ -3,7 +3,7 @@
 * Breadboards for testing & veroboard for final
 * Wires, lots and lots of wires
 
-### Resisters
+### Resistors
 * 1k ohm (x1)
 
 ### Capacitors
