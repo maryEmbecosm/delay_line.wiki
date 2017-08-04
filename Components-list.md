@@ -3,11 +3,11 @@
 * Breadboards for testing & veroboard for final
 * Wires, lots and lots of wires
 
-###Resisters
+### Resisters
 * 1k ohm (x1)
 
-###Capacitors
+### Capacitors
 * 100nF (x1)
 
-###Operational amplifiers
+### Operational amplifiers
 *Lm741 (x2)
