@@ -4,4 +4,4 @@ The 5v to 3.3v circuit works; when input = 5v, output = 3.36v.
 And the 3.3v to 5v circuit works; when input = 3.3v, output = 5.05v.
 
 ---
-![](shifter1_schem.png)
+![](Home/Documents/chiphack/Shifter/shifter1_schem.png)
