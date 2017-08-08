@@ -1,0 +1,1 @@
+The level shifters are necessary to be able to link the Arduino (5v) to the MyStorm (3.3v). They form two separate, similar circuits to convert 5v to 3.3v and 3.3v to 5v.
