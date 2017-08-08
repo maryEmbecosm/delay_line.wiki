@@ -1,4 +1,4 @@
-Please see the circuit diagram
+Please see the circuit diagram (bottom)
 
 * Arduino Uno
 * 5v DC source (batteries & stuff)
@@ -26,3 +26,6 @@ Please see the circuit diagram
 ### Operational amplifiers
 * lm741 (x2)
 * lm339 (x1)
+
+### Circuit
+![](https://github.com/maryEmbecosm/delay_line/blob/master/delayLineFin.png)
