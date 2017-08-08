@@ -1,8 +1,11 @@
 The EDSAC computer had over thirty delay lines. The hardware peripheral air delay line shall be simulating the 72 bit accumulator since it is one of smaller lines.
+This air delay line will send the 72 bits in 2 seconds due to the length of the tube which is small due to strength of the microphone.
+
 ---
-* The velocity, v, of sound through air is 343m/s.
-* If distance if 1m, total delay is 1/343 = 0.002915452s = 2.92ms.
-* Delay per bit is 2.92*10^-3/72 = 0.000040492s = 40.5us = 24696 = 24.7kHz
+Calculations: 
+* The velocity of sound through air is 343m/s.
+* If distance is 1m, total delay is 1/343 = 0.002915452s = 2.92ms.
+* Delay per bit is 2.92*10^-3/72 = 0.000040492s = 40.5us = 1/24696 = 1/(24.7kHz)
 * Frequency is 343/(1/72) = 343*72 = 24696 = 24.7kHz
 ---
 Plan:
@@ -27,3 +30,4 @@ There are some problems that will be faced:
 
 * Reflections (leave tube open? experiment with the reflections)
 * Interfacing (since doing once hardware done may get hardware wrong)
+* V. loud
