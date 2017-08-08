@@ -9,3 +9,15 @@ And the 3.3v to 5v circuit works; when input = 3.3v, output = 5.05v.
 
 3.3v to 5v
 ![](https://github.com/maryEmbecosm/delay_line/blob/master/shifter2_schem.png)
+
+---
+Components:
+* R1: 1k ohms
+* R2: 1k ohms
+* R3: 1k ohms
+* R4: 470 ohms
+* R5: 1k ohms
+* R6: 1k ohms
+* R7: 1k ohms
+* R8: 1.5k ohms
+* BC547 (x4)
