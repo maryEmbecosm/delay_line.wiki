@@ -4,4 +4,8 @@ The 5v to 3.3v circuit works; when input = 5v, output = 3.36v.
 And the 3.3v to 5v circuit works; when input = 3.3v, output = 5.05v.
 
 ---
+5v to 3.3v
 ![](https://github.com/maryEmbecosm/delay_line/blob/master/shifter1_schem.png)
+
+3.3v to 5v
+![](https://github.com/maryEmbecosm/delay_line/blob/master/shifter2_schem.png)
