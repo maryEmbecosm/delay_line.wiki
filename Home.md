@@ -9,10 +9,10 @@ Calculations:
 * Frequency is 343/(1/72) = 343*72 = 24696 = 24.7kHz
 ---
 The circuit plan is:
-* Speaker has a low pas filter
-* Microphone is amplified with lm741 inverter circuit twice
+* Speaker has a low pass filter
+* Microphone is amplified with lm741 inverter amplifier circuit twice
 * Inverter output can go into a half wave rectifier
-* Can use a lm339 compatator
+* Can use a lm339 compatator circuit to make more digital
 * Able to get output between 0v and 0.3v
 * Needs more amplification
 * Use a 3 transistor circuit??
